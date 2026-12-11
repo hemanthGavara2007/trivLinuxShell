@@ -46,6 +46,16 @@ Yep there are many factors which make it special and try-worthy
 
 Still many others are in development and will be finished soon
 
+# How to run it ?
+- First, Clone the github repo
+- Then from the linux terminal, run this
+  '''
+make
+
+./my_shell
+  '''
+
+
 # Disclaimer !!!
 The shell is still in development and is made for educational purposes. Also implying that in Beta stage, there is a possibility to encounter errors, so be careful about the commands to use
 
