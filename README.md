@@ -46,14 +46,28 @@ Yep there are many factors which make it special and try-worthy
 
 Still many others are in development and will be finished soon
 
-# How to run it ?
-- First, Clone the github repo
-- Then from the linux terminal, run this
-- 
-  '''make
-  ./my_shell
-  '''
+## How to Run It
 
+1. First, clone the GitHub repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate into the cloned repository:
+
+   ```bash
+   cd <repository-folder>
+   ```
+
+3. Open the Linux terminal and run the following commands:
+
+   ```bash
+   make
+   ./my_shell
+   ```
+
+And watch the magic happen !!
 
 # Disclaimer !!!
 The shell is still in development and is made for educational purposes. Also implying that in Beta stage, there is a possibility to encounter errors, so be careful about the commands to use
