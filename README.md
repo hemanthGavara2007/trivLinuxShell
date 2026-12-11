@@ -49,10 +49,9 @@ Still many others are in development and will be finished soon
 # How to run it ?
 - First, Clone the github repo
 - Then from the linux terminal, run this
-  '''
-make
-
-./my_shell
+- 
+  '''make
+  ./my_shell
   '''
 
 
